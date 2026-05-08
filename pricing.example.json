@@ -1,0 +1,27 @@
+{
+  "ios_bundle_id": "com.example.app",
+  "android_package": "com.example.app",
+  "products": [
+    {
+      "name": "weekly",
+      "ios_subscription_id": "com.example.app.weekly",
+      "android_product_id": "weekly_subscription",
+      "android_base_plan_id": "weekly",
+      "base_usd": 5.99
+    },
+    {
+      "name": "yearly",
+      "ios_subscription_id": "com.example.app.yearly",
+      "android_product_id": "yearly_subscription",
+      "android_base_plan_id": "yearly",
+      "base_usd": 49.99
+    },
+    {
+      "name": "yearly_discount",
+      "ios_subscription_id": "com.example.app.yearly_discount",
+      "android_product_id": "yearly_discount_subscription",
+      "android_base_plan_id": "yearly",
+      "base_usd": 29.99
+    }
+  ]
+}

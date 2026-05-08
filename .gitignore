@@ -1,0 +1,26 @@
+# Local user config — copy pricing.example.json to pricing.json and fill in
+pricing.json
+
+# In case PPP_CACHE_DIR / PPP_SNAPSHOTS_DIR are pointed at the cwd
+.ppp_cache/
+.ppp_snapshots/
+
+# Credentials — never commit
+credentials.json
+*.p8
+*-service-account*.json
+play-store-credentials*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
